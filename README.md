@@ -28,7 +28,7 @@ Because Luna is a small unsigned app, **Windows SmartScreen** may still warn "un
 ## What it does
 
 - Live speech-to-text captions, powered by the **Parakeet Ultra** engine on your graphics card
-- Voice commands for **avatars and outfits** ("Luna, wear marshmallow")
+- Voice commands for **avatars and outfits** 
 - **Corrections** you can teach it, **now-playing** music display, and more
 - **English and Russian**
 
