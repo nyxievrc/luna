@@ -1,12 +1,22 @@
 # Luna 🌙
 
-**Moonlit live captions for VRChat.** Luna listens to your mic and shows live captions of what you say — on your avatar and in the chatbox — so people can read you in VR.
+**Moonlit live captions for VRChat.** 
+
+Luna listens to your mic and shows live captions of what you say — on your avatar and in the chatbox — so people can read you in VR.
 
 ## Download
 
 Grab the latest **[Luna-Standalone ZIP from Releases »](https://github.com/nyxievrc/luna/releases/latest)**, unzip it anywhere, and run `Luna.exe`.
 
 > Luna is shared privately — you'll need an **invite code** from me to activate it on your PC.
+
+## Is it safe?
+
+Yes — the download is **clean on [VirusTotal: 0/64 »](https://www.virustotal.com/gui/file/2ee70dd651a5bd5db9c8f380ce94bb89196cd729c2f2eb1d1134d842bafe767a)** (scanned by 64 antivirus engines, zero detections).
+
+Because Luna is a small unsigned app, **Windows SmartScreen** may still warn "unknown publisher" the first time you run it — that's normal for indie software. Click **More info → Run anyway**.
+
+`Luna-Standalone-1.2.2.zip` SHA-256: `2ee70dd651a5bd5db9c8f380ce94bb89196cd729c2f2eb1d1134d842bafe767a`
 
 ## Quick start
 
