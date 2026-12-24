@@ -1,0 +1,35 @@
+name: Announce release on Discord
+
+on:
+  release:
+    types: [published]
+
+jobs:
+  announce:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Post release to Discord
+        env:
+          WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          R_NAME: ${{ github.event.release.name }}
+          R_TAG: ${{ github.event.release.tag_name }}
+          R_URL: ${{ github.event.release.html_url }}
+          R_BODY: ${{ github.event.release.body }}
+        run: |
+          title_name="${R_NAME:-$R_TAG}"
+          payload=$(jq -n \
+            --arg name "$title_name" \
+            --arg tag "$R_TAG" \
+            --arg url "$R_URL" \
+            --arg body "$R_BODY" \
+            '{
+              username: "Luna Releases",
+              embeds: [ {
+                title: ("🌙 " + $name + " is out!"),
+                url: $url,
+                description: ( if ($body | length) > 0 then $body else "A new version of Luna is available — update from the app at launch." end ),
+                color: 10980346,
+                footer: { text: ("Version " + $tag) }
+              } ]
+            }')
+          curl -sS -X POST -H "Content-Type: application/json" -d "$payload" "$WEBHOOK"
